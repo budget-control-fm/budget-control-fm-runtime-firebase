@@ -1,0 +1,33 @@
+{
+  "name": "budget-control-fm-runtime-firebase",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "functions:build": "npm --prefix functions run build",
+    "functions:dev": "npm --prefix functions run dev",
+    "emu": "cd firebase && firebase emulators:start --inspect-functions",
+    "dev": "npm-run-all -p functions:dev emu",
+    "build": "npm run functions:build"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/budget-control-fm/budget-control-fm-runtime-firebase.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/budget-control-fm/budget-control-fm-runtime-firebase/issues"
+  },
+  "homepage": "https://github.com/budget-control-fm/budget-control-fm-runtime-firebase#readme",
+  "devDependencies": {
+    "firebase-tools": "^15.8.0",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "firebase-admin": "^13.7.0",
+    "firebase-functions": "^7.1.0"
+  }
+}
