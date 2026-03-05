@@ -5,9 +5,9 @@
   "main": "index.js",
   "scripts": {
     "functions:build": "npm --prefix functions run build",
-    "functions:dev": "npm --prefix functions run dev",
-    "emu": "cd firebase && firebase emulators:start --inspect-functions",
-    "dev": "npm-run-all -p functions:dev emu",
+    "functions:dev": "npm --prefix functions run build:watch",
+    "emu": "firebase emulators:start --inspect-functions",
+    "dev": "npm run functions:dev & npm run emu",
     "build": "npm run functions:build"
   },
   "repository": {
